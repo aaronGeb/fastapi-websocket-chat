@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 
-from database.database import Base
+from core.database import Base
 from sqlalchemy import (
     Boolean,
     DateTime,
